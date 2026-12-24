@@ -1,0 +1,35 @@
+[Unit]
+Description=Pitblu Christmas Edition dashboard
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=exec
+DynamicUser=yes
+StateDirectory=pitblu-christmas
+StateDirectoryMode=0700
+WorkingDirectory=/opt/pitblu-christmas/current
+Environment=PATH=/opt/pitblu-christmas/runtime/bin:/usr/local/bin:/usr/bin:/bin
+Environment=PITBLU_DB=/var/lib/pitblu-christmas/state.sqlite3
+EnvironmentFile=/etc/pitblu-christmas/app.env
+LoadCredential=core-token:/etc/pitblu-christmas/core-token
+LoadCredential=operator-code:/etc/pitblu-christmas/operator-code
+ExecStart=/usr/bin/env node /opt/pitblu-christmas/current/server/index.mjs
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=20
+UMask=0077
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+PrivateTmp=yes
+PrivateDevices=yes
+RestrictSUIDSGID=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6 AF_NETLINK
+CapabilityBoundingSet=
+
+[Install]
+WantedBy=multi-user.target

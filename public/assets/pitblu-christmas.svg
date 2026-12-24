@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 246 88" role="img" aria-label="Pitblu">
+  <defs>
+    <linearGradient id="silk" x1=".1" y1="0" x2=".78" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ff6772"/><stop offset=".42" stop-color="#d6273a"/><stop offset=".82" stop-color="#970d26"/><stop offset="1" stop-color="#640818"/>
+    </linearGradient>
+    <linearGradient id="cuff" x2="0" y2="1">
+      <stop stop-color="#fffefa"/><stop offset=".55" stop-color="#f4f0e1"/><stop offset="1" stop-color="#aabcb4"/>
+    </linearGradient>
+    <radialGradient id="pom" cx=".34" cy=".23" r=".8">
+      <stop stop-color="#fff"/><stop offset=".53" stop-color="#eee9d9"/><stop offset="1" stop-color="#a6b0a9"/>
+    </radialGradient>
+  </defs>
+  <g fill="#f5f8f7" fill-rule="evenodd" transform="translate(35 18) scale(.88 .85)">
+    <path d="M12 44a23 23 0 1 1 11 19.6V81H12zm23-11.5a11.5 11.5 0 1 0 0 23 11.5 11.5 0 0 0 0-23"/>
+    <circle cx="70" cy="16" r="6.3"/><rect x="64.4" y="27" width="11.2" height="39.6" rx="1.6"/>
+    <path d="M86 18h11.4v9h13.7v10.2H97.4v13.6c0 4.2 3.3 6.8 6.6 6.8 2 0 4.2-.5 6.1-1.4v9c-2.9 1.5-6.3 2.2-10 2.2-9.5 0-14.1-4.9-14.1-14.8z"/>
+    <path d="M119 11h11v19.7a22 22 0 1 1-11 18.8zm22 24.2a11 11 0 1 0 .1 22 11 11 0 0 0-.1-22"/>
+    <rect x="171" y="11" width="11" height="55.6" rx="1.7"/>
+    <path d="M193 27h11.2v20.5c0 5.7 3.7 9.5 9.3 9.5s9.3-3.8 9.3-9.5V27H234v19.9c0 13.3-7.7 20.5-20.5 20.5S193 60.2 193 46.9z"/>
+  </g>
+  <g transform="translate(96 4) scale(-1.7 1.13) rotate(-13 24 27)">
+    <path d="M10 32c1.2-4.5 2.3-8.7 3.6-13.4C16.4 8.7 20.8 4.2 28.2 4c8.5-.2 16.3 5.6 18.6 11.8 1.4 3.9.9 7.6 2.8 10.5-5.5-.1-9.2-2-11.9-5.7-1.7-2.4-2.7-4.1-5.9-6.2 1.8 5.1 3.4 10.6 5.5 16.8z" fill="url(#silk)" stroke="#8f1429" stroke-width=".6"/>
+    <path d="M16.5 20.1c2.9-8.4 6.1-13.1 12.3-13.8 4.9-.6 10.3 2.1 13.3 5.5-5.9-4.2-10.3-4.1-14.8-2.4-4 1.5-7 4.8-10.8 10.7z" fill="#ffa1a5" opacity=".48"/>
+    <path d="M31.2 12.9c3.1 4.4 6.1 7.6 9.1 9.7-5.4-1.4-8.5-3.8-10-8.1-.5-1.6.1-2.7.9-1.6z" fill="#7e1027" opacity=".62"/>
+    <path d="M7.4 31.1c.7-1.7 3.2-2.6 4.7-2.1 7.2-2.5 16.6-2.8 23.2-.8 2.3-.4 4 1.3 4.4 3.3 1.1.6 1.5 2.8.2 4.1-.7 2.4-2.5 2.8-4.2 2.3-9.5-1.9-17.4-1.5-24.9 1.1-1.3.5-3.7 0-4.2-1.7-1.4-.8-1.4-3.3.2-4.7z" fill="url(#cuff)" stroke="#e4e4d7" stroke-width=".5"/>
+    <path d="M9 33c6.8-3.4 20.5-4.7 29.2-1.4M10.4 37.5l2.7-1.1m5.8-2.1 1-1.2m9.4 1.9 2.1.4m2.3-2 1.8 1.1" fill="none" stroke="#fffefa" stroke-linecap="round" stroke-width=".8" opacity=".8"/>
+    <path d="M45.9 21.1c1-.7 2.1-.6 2.9.1 1.8-.4 3.2 1 3.2 2.6 1.4 1.3.8 3.2-.2 4.2.1 1.5-1.4 2.9-3.1 2.8-1.1 1.4-3.9.9-4.5-.4-1.7-.2-2.9-2.1-2.3-3.5-.9-1.6.2-3.2 1.6-3.7.3-.9 1.2-1.9 2.4-2.1z" fill="url(#pom)"/>
+    <path d="M44.6 24.5c1.6-1.6 3.1-1.7 4.7-1.1m-5.8 3.2.3.6m3.5 2.4 1.2-.2" fill="none" stroke="#fff" stroke-width=".7" stroke-linecap="round"/>
+  </g>
+</svg>

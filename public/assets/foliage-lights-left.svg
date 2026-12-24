@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 832 490">
+  <defs>
+    <radialGradient id="glow">
+      <stop stop-color="#ffe9a2" stop-opacity=".82"/>
+      <stop offset=".2" stop-color="#ffce74" stop-opacity=".54"/>
+      <stop offset=".47" stop-color="#ffc14c" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#ffb63e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hot" cx=".34" cy=".29" r=".76">
+      <stop stop-color="#fffefa"/><stop offset=".56" stop-color="#fff8d4"/>
+      <stop offset="1" stop-color="#ffde8f"/>
+    </radialGradient>
+    <g id="bulb">
+      <circle r="32" fill="url(#glow)"/>
+      <path d="M0 3v9" stroke="#806038" stroke-width="3.8" stroke-linecap="round"/>
+      <ellipse rx="6.4" ry="7.7" fill="url(#hot)"/>
+      <ellipse cx="-2" cy="-1.8" rx="2.8" ry="3.4" fill="#fffefa"/>
+    </g>
+  </defs>
+  <path d="M-16 252 C 36 255 72 239 112 274 S 191 333 249 302 C 258 355 302 402 362 405 C 397 417 431 362 448 379 Q 477 401 513 423 T 611 456 Q 661 451 690 483" fill="none" stroke="#140e08" stroke-opacity=".83" stroke-width="2.6"/>
+  <path d="M-16 252 C 36 255 72 239 112 274 S 191 333 249 302 C 258 355 302 402 362 405 C 397 417 431 362 448 379 Q 477 401 513 423 T 611 456 Q 661 451 690 483" fill="none" stroke="#b6954b" stroke-opacity=".83" stroke-width="1.1"/>
+  <g>
+    <use href="#bulb" x="11" y="246" transform="rotate(15 11 246)"/>
+    <use href="#bulb" x="246" y="302" transform="rotate(-31 246 302)"/>
+    <use href="#bulb" x="366" y="405" transform="rotate(18 366 405)"/>
+    <use href="#bulb" x="448" y="379" transform="rotate(32 448 379)"/>
+    <use href="#bulb" x="514" y="422" transform="rotate(-24 514 422)"/>
+    <use href="#bulb" x="607" y="453" transform="rotate(6 607 453)"/>
+  </g>
+</svg>
