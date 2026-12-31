@@ -76,6 +76,8 @@ test('two browsers share assignments, live cooking, alarms and recovery', async 
     await expect(page.getByRole('button', { name: 'Start Christmas cook' })).toBeVisible()
     expect(errors).toEqual([])
   } finally {
+    // Stop both browser clients before shutting down their event-stream server.
+    await page.close()
     await follower.close()
     if (app.server.listening) await app.close()
     await gateway.close()
